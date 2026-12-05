@@ -40,15 +40,15 @@ Zero CPU bloat • Standalone • Full \*\*EN / RU\*\* localization
 ## 🧩 Other Addons by Good\\\_day\\\_WoW
 
 
-\* \*\*\[FarmLedger Forever](https://www.curseforge.com/wow/addons/farmledger-forever)\*\* — Auction price history, median tracker, bag loot estimator \& live farm session tracker
+* **[FarmLedger Forever](https://www.curseforge.com/wow/addons/farmledger-forever)** — Auction price history, median tracker, bag loot estimator \& live farm session tracker
 
 
 
-\* \*\*\[MilestonesForever](https://www.curseforge.com/wow/addons/milestonesforever)\*\* — Interactive progression guide for class quests, attunements, zones \& custom Forever dungeons
+* **[MilestonesForever](https://www.curseforge.com/wow/addons/milestonesforever)** — Interactive progression guide for class quests, attunements, zones \& custom Forever dungeons
 
 
 
-\* \*\*\[ForeverReady](https://www.curseforge.com/wow/addons/foreverready)\*\* — One-click pre-dungeon \& raid readiness traffic light
+* **[ForeverReady](https://www.curseforge.com/wow/addons/foreverready)** — One-click pre-dungeon \& raid readiness traffic light
 
 
 
@@ -76,7 +76,7 @@ All addons are \\\*\\\*100% free\\\*\\\* and open-source.
 
 
 
-Feedback, bug reports, and optional coffee support:  \*\*\[Boosty](https://boosty.to/good\_day\_wow)\*\*
+Feedback, bug reports, and optional coffee support:  **[Boosty](https://boosty.to/good\_day\_wow)**
 
 
 
