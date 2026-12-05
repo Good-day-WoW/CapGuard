@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: CapGuard
+## Notes: Universal stat cap tracker and smart gear comparison tooltip for all classes (WoW Forever)
+## Notes-ruRU: Универсальный трекер капов и умная примерка экипировки для всех классов (WoW Forever)
+## Author: Good_day_WoW (Хорошего Дня)
+## Version: 2.0
+## IconTexture: Interface\Icons\INV_Shield_06
+## SavedVariablesPerCharacter: CapGuardCharDB
+
+Core.lua
